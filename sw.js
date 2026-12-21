@@ -1,4 +1,4 @@
-const CACHE = "cyber-level-9-v10";
+const CACHE = "cyber-level-9-v11";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
