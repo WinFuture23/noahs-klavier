@@ -1,8 +1,8 @@
-const CACHE = "cyber-level-9-v4";
+const CACHE = "cyber-level-9-v5";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
-    caches.open(CACHE).then((cache) => cache.addAll(["./", "./index.html", "./manifest.webmanifest"])),
+    caches.open(CACHE).then((cache) => cache.addAll(["./", "./index.html", "./manifest.webmanifest", "./robots.txt"])),
   );
   self.skipWaiting();
 });
