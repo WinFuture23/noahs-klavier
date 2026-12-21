@@ -1,4 +1,4 @@
-const CACHE = "noah-klavier-v1";
+const CACHE = "cyber-level-9-v2";
 
 self.addEventListener("install", (event) => {
   event.waitUntil(

@@ -1,14 +1,14 @@
 {
-  "name": "Noahs Klavier",
-  "short_name": "Klavier",
+  "name": "CYBER LEVEL 9",
+  "short_name": "CYBER 9",
   "lang": "de-DE",
-  "description": "Ein fröhliches, werbefreies Klavier-Rhythmusspiel für Kinder.",
+  "description": "Schnelles Neon-Kachelspiel mit treibendem Beat.",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
-  "background_color": "#ffe4f3",
-  "theme_color": "#ff8ec8",
+  "background_color": "#040714",
+  "theme_color": "#040714",
   "icons": [
     {
       "src": "./icons/icon-192.png",
